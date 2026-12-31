@@ -2,12 +2,12 @@ import { createClient } from '@supabase/supabase-js';
 import nodemailer from 'nodemailer';
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://mpymsolehyodfyamnpqn.supabase.co';
-const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'REMOVED_SECRET';
+const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY ;
 
 const SMTP_HOST = process.env.SMTP_HOST || 'smtp.gmail.com';
 const SMTP_PORT = parseInt(process.env.SMTP_PORT || '465', 10);
 const SMTP_USER = process.env.SMTP_USER || process.env.GMAIL_USER || 'mygovtaihub@gmail.com';
-const SMTP_PASS = process.env.SMTP_PASS || process.env.GMAIL_APP_PASS || 'REMOVED_SECRET';
+const SMTP_PASS = process.env.SMTP_PASS || process.env.GMAIL_APP_PASS || '';
 const SENDER_EMAIL = process.env.SMTP_SENDER_EMAIL || 'mygovtaihub@gmail.com';
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);

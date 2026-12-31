@@ -18,11 +18,11 @@ services:
       - key: SMTP_USER
         value: mygovtaihub@gmail.com
       - key: SMTP_PASS
-        value: REMOVED_SECRET
+        sync: false
       - key: GMAIL_USER
         value: mygovtaihub@gmail.com
       - key: GMAIL_APP_PASS
-        value: REMOVED_SECRET
+        sync: false
       - key: SMTP_FROM
         value: '"MyGovt AI Hub" <mygovtaihub@gmail.com>'
       - key: SMTP_SENDER_EMAIL
